@@ -3,9 +3,10 @@
 .phpunit.result.cache
 composer.lock
 .idea/
-.vscode/
 vendor/
 index.php
 phpunit.xml
 updater/ReleaseNotesUpdater/release_notes.md
 example.php
+config.bat
+node_modules
